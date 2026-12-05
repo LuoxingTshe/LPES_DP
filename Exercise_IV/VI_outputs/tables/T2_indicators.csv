@@ -1,0 +1,10 @@
+indicator,value,note
+source patches,52.0,
+habitat in source patches (ha),272.3,
+feasible links (LCP cost <= budget),434.0,"budget = 10,000"
+sub-networks,6.0,groups of patches joined by feasible links
+habitat in largest sub-network (ha),198.5,
+habitat in largest sub-network (%),72.9,
+mean LCP cost to nearest other patch,1358.0,
+bridges needed to join all sub-networks,4.0,sub-networks >= min_component_ha only
+total cost of these bridges,46526.0,lower = better connected

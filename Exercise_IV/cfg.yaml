@@ -1,0 +1,51 @@
+# Exercise IV – hedgehog connectivity in Zürich-Oerlikon. All paths are relative to this file.
+# Every value here has a line in DECISIONS.md (section number in brackets).
+paths:
+  raw: III_data_raw
+  processed: IV_data_processed
+  tables: VI_outputs/tables
+  figures: VI_outputs/figures
+  maps: VI_outputs/maps
+
+files:
+  lulc: avzh_lulc.gpkg          # course data: AV land cover, polygons, EPSG:2056, fields lulc_id / artzh
+
+grid:
+  res: 2                        # m (Braaker et al. 2014: same city, same species) [2]
+  crs: EPSG:2056
+  # study area 3 x 3 km around Zürich Oerlikon station, shifted 500 m SW so that < 1 ha lies outside the city [8.1]
+  window: [2681400, 1249800, 2684400, 1252800]   # xmin, ymin, xmax, ymax
+  fill_resistance: 100          # cells without any polygon (outside the city, < 1 ha): treated as sealed
+
+# Course classes (lulc_id in the data) -> model class. Only change: sports lawns become grassland [8.1-3]
+reclass_by_artzh:
+  "Sportanlage humusiert": 2    # course data: parks (1). Pure lawn has no habitat value -> grassland
+
+# Resistance per model class [1], [8.1-5]
+resistance:
+  1: 1        # Parks and open green spaces   – core habitat
+  2: 5        # Grassland / meadows           – movement and foraging
+  3: 15       # Street trees / hedgerows      – corridor element
+  4: 1        # Gardens (AV "Hausumschwung humusiert") – script: "Parks and gardens = 1"; course data had 20
+  5: 60       # Minor roads and pavements     – partial barrier
+  6: 1000     # Major roads (>= 8 m) and railways – near-complete barrier
+  7: 100      # Buildings / sealed surfaces
+  8: 1000     # Water
+  9: 1        # Forest                        – script: core habitat [8.2]
+
+barrier_min_resistance: 1000    # these polygons are burnt a second time with all_touched=True (no diagonal leaks) [6]
+
+habitat:
+  classes: [1, 4, 9]            # parks, gardens, forest = core habitat (script table) [8.1-5, 8.2]
+  # footpaths / pavements / forest roads have no motor traffic: they join a patch when they lie inside habitat [8.1-2]
+  merge_paths: ["Veloweg, Fussweg", "Trottoir", "Waldstrasse"]
+  merge_min_share: 0.75         # share of the path outline that must touch habitat to count as "inside"
+  min_patch_ha: 1.0             # smallest home ranges reported ~1.3–1.5 ha (Rasmussen et al. 2019) [8.1-4]
+  connectivity: 8               # 8-neighbour cells belong to the same patch
+
+connectivity:
+  # cost = sum(resistance x metres). A link between two patches is "feasible" if its LCP cost is <= budget.
+  # 10'000 = e.g. 2 km through grassland (5) or ~170 m of minor road (60). Own judgement -> test 5'000 / 20'000.
+  budget: 10000
+  min_component_ha: 2.0         # sub-networks smaller than this are left out of the bridging analysis
+  bottleneck_min_resistance: 60 # cells on a bridging LCP with resistance >= this are bottleneck cells
