@@ -1,0 +1,12 @@
+lucode,name,n_polygons,vector_ha,raster_ha,raster_vs_vector_pct,share_of_area_pct,original_classes
+1,building,30059,611.27,611.21,100.0,16.53,Gebaeude.Gebaeude; Gebaeude.Tank
+2,road,5672,498.73,498.85,100.0,13.49,befestigt.Strasse_Weg; befestigt.Trottoir; befestigt.Verkehrsinsel
+3,other_paved,5026,412.45,412.28,100.0,11.15,befestigt.uebrige_befestigte.uebrige_befestigte; befestigt.uebrige_befestigte.Fabrikareal; befestigt.uebrige_befestigte.Hafenareal; befestigt.uebrige_befestigte.Sportanlage_befestigt; befestigt.uebrige_befestigte.Gewaesservorland_befestigt
+4,rail,139,111.1,111.09,100.0,3.0,befestigt.Bahn.Bahnareal; befestigt.Bahn.Tramareal
+5,tree,64165,40.53,39.52,97.5,1.07,humusiert.Baum
+6,forest,361,414.72,414.63,100.0,11.21,bestockt.geschlossener_Wald
+7,other_wooded,188,21.9,21.92,100.1,0.59,bestockt.uebrige_bestockte
+8,park_garden,5247,915.14,915.31,100.0,24.75,humusiert.Gartenanlage.Gartenanlage; humusiert.Gartenanlage.Parkanlage_Spielplatz; humusiert.Gartenanlage.Friedhof; humusiert.Gartenanlage.Schrebergarten; humusiert.Gartenanlage.Tierpark; humusiert.Gartenanlage.Sportanlage_humusiert
+9,other_grass,1605,109.4,109.21,99.8,2.95,humusiert.uebrige_humusierte.uebrige_humusierte; humusiert.uebrige_humusierte.Gewaesservorland_humusiert
+10,agriculture,304,410.56,410.52,100.0,11.1,humusiert.Acker_Wiese_Weide; humusiert.Intensivkultur.Reben; humusiert.Intensivkultur.uebrige_Intensivkultur
+11,water,997,153.21,153.2,100.0,4.14,Gewaesser.fliessendes; Gewaesser.stehendes; befestigt.Wasserbecken

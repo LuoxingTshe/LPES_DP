@@ -1,0 +1,22 @@
+wov_code,wov_name,gemeinde_name,hectares,priority_hectares,residents_65plus,priority_65plus,priority_mean_tair,priority_mean_deficit,income_median,low_income,priority_share_pct,share_of_all_priority_65plus_pct
+6,Gundeldingen,Basel,94,47,3102,2114.0,37.18,0.93,50845,True,50.0,14.1
+17,Matthäus,Basel,60,41,2219,1774.0,37.36,0.94,42025,True,68.33,11.83
+11,St. Johann,Basel,117,37,3275,1651.0,37.4,0.93,44185,True,31.62,11.01
+10,Iselin,Basel,99,40,3054,1552.0,37.35,0.93,45149,True,40.4,10.35
+3,Am Ring,Basel,86,38,2391,1540.0,37.45,0.93,58998,False,44.19,10.27
+9,Gotthelf,Basel,43,22,1542,998.0,37.38,0.93,53051,False,51.16,6.66
+8,Bachletten,Basel,133,23,3299,839.0,37.29,0.92,60712,False,17.29,5.6
+18,Klybeck,Basel,42,17,1140,676.0,37.27,0.93,37996,True,40.48,4.51
+13,Clara,Basel,24,11,975,613.0,37.38,0.94,44184,True,45.83,4.09
+2,Vorstädte,Basel,78,14,1295,540.0,37.4,0.93,64590,False,17.95,3.6
+4,Breite,Basel,59,10,1909,530.0,37.01,0.92,47981,True,16.95,3.54
+14,Wettstein,Basel,51,9,1168,340.0,37.22,0.92,57389,False,17.65,2.27
+1,Altstadt Grossbasel,Basel,33,9,600,338.0,37.49,0.95,53825,False,27.27,2.25
+12,Altstadt Kleinbasel,Basel,24,8,532,325.0,37.43,0.95,46803,True,33.33,2.17
+20,Riehen,Riehen,465,7,6779,301.0,36.02,0.93,64063,False,1.51,2.01
+16,Rosental,Basel,44,8,834,298.0,37.08,0.94,48835,True,18.18,1.99
+5,St. Alban,Basel,168,7,3179,288.0,37.22,0.92,65125,False,4.17,1.92
+19,Kleinhüningen,Basel,25,4,605,187.0,37.22,0.91,40440,True,16.0,1.25
+7,Bruderholz,Basel,182,2,2575,61.0,36.85,0.92,66882,False,1.1,0.41
+30,Bettingen,Bettingen,52,1,434,25.0,33.42,0.91,68431,False,1.92,0.17
+15,Hirzbrunnen,Basel,120,0,2353,0.0,,,53635,False,0.0,0.0

@@ -1,0 +1,19 @@
+{
+    "args": {
+        "aoi_vector_path": "../../IV_data_processed/T1_aoi_municipalities_BS.gpkg",
+        "biophysical_table_path": "../../IV_data_processed/T1_biophysical_table.csv",
+        "cc_method": "factors",
+        "do_energy_valuation": false,
+        "do_productivity_valuation": false,
+        "green_area_cooling_distance": "100",
+        "lulc_raster_path": "../../IV_data_processed/T3_S1_courtyards_lulc_2m_BS.tif",
+        "ref_eto_raster_path": "../../IV_data_processed/T1_et0_BS.tif",
+        "results_suffix": "S1_courtyards_r500",
+        "t_air_average_radius": "500",
+        "t_ref": "28.1",
+        "uhi_max": "10.3",
+        "workspace_dir": "~/Documents/InVEST/T3_S1_courtyards"
+    },
+    "invest_version": "3.20.2",
+    "model_id": "urban_cooling_model"
+}

@@ -1,0 +1,106 @@
+# Exercise II – parameters. All paths are relative to this file.
+paths:
+  raw: III_data_raw/Data_Exercise_II
+  processed: IV_data_processed
+  tables: VI_outputs/tables
+  figures: VI_outputs/figures
+  maps: VI_outputs/maps
+
+files:
+  landcover: Land cover (Geoportal BS)/bodenbedeckung.shp
+  stations: Temperature stations (Geoportal BS)/stations_temp.shp
+  et0: Evapotranspiration (FAO)/ET0_summer_mean.tif
+  municipalities: Administrative boundaries (swisstopo)/swissBOUNDARIES3D_1_5_TLM_HOHEITSGEBIET.shp
+  statpop: ../Task2_context/STATPOP (BFS)/statistik-bevoelkerung_haushalte_2025_ha_2056.csv
+  wohnviertel: ../Task2_context/Wohnviertel (data.bs.ch)/100042_wohnviertel.geojson
+  tax: ../Task2_context/Wohnviertel (data.bs.ch)/100165_steuerstatistik_wohnviertel.csv
+
+# Study area = Canton Basel-Stadt = the extent of the land-cover data
+municipalities: [Basel, Riehen, Bettingen]
+
+res: 2              # m; a median tree crown (~10 m²) covers 2–3 cells
+nodata: 255         # LULC nodata (uint8)
+et0_buffer_m: 2000  # ET0 is clipped to the AOI bounds plus this buffer
+
+# Merged LULC classes: lucode -> [name, original "landcover" values]
+# Every original class must appear exactly once (checked in Stage 1).
+classes:
+  1:  [building,        [Gebaeude.Gebaeude, Gebaeude.Tank]]
+  2:  [road,            [befestigt.Strasse_Weg, befestigt.Trottoir, befestigt.Verkehrsinsel]]
+  3:  [other_paved,     [befestigt.uebrige_befestigte.uebrige_befestigte,
+                         befestigt.uebrige_befestigte.Fabrikareal,
+                         befestigt.uebrige_befestigte.Hafenareal,
+                         befestigt.uebrige_befestigte.Sportanlage_befestigt,
+                         befestigt.uebrige_befestigte.Gewaesservorland_befestigt]]
+  4:  [rail,            [befestigt.Bahn.Bahnareal, befestigt.Bahn.Tramareal]]
+  5:  [tree,            [humusiert.Baum]]
+  6:  [forest,          [bestockt.geschlossener_Wald]]
+  7:  [other_wooded,    [bestockt.uebrige_bestockte]]
+  8:  [park_garden,     [humusiert.Gartenanlage.Gartenanlage,
+                         humusiert.Gartenanlage.Parkanlage_Spielplatz,
+                         humusiert.Gartenanlage.Friedhof,
+                         humusiert.Gartenanlage.Schrebergarten,
+                         humusiert.Gartenanlage.Tierpark,
+                         humusiert.Gartenanlage.Sportanlage_humusiert]]
+  9:  [other_grass,     [humusiert.uebrige_humusierte.uebrige_humusierte,
+                         humusiert.uebrige_humusierte.Gewaesservorland_humusiert]]
+  10: [agriculture,     [humusiert.Acker_Wiese_Weide, humusiert.Intensivkultur.Reben,
+                         humusiert.Intensivkultur.uebrige_Intensivkultur]]
+  11: [water,           [Gewaesser.fliessendes, Gewaesser.stehendes, befestigt.Wasserbecken]]
+
+# Biophysical table (InVEST Urban Cooling, "factors" method) – sources: VI_outputs/tables/T1_parameter_sources.md
+# lucode: [shade, kc, albedo, green_area]
+biophysical:
+  1:  [0,    0.001, 0.15,  0]   # building
+  2:  [0,    0.001, 0.14,  0]   # road
+  3:  [0,    0.001, 0.20,  0]   # other_paved
+  4:  [0,    0.48,  0.265, 0]   # rail
+  5:  [1,    0.95,  0.20,  1]   # tree
+  6:  [1,    1.00,  0.15,  1]   # forest
+  7:  [0.5,  0.95,  0.15,  1]   # other_wooded
+  8:  [0,    0.83,  0.20,  1]   # park_garden (trees are mapped separately -> no shade here)
+  9:  [0,    0.83,  0.20,  1]   # other_grass
+  10: [0,    0.75,  0.20,  1]   # agriculture
+  11: [0,    0.75,  0.05,  1]   # water (script work-around, Zawadzka et al. 2021)
+
+# Other InVEST inputs (mandatory fields only; weights stay at the defaults 0.6 / 0.2 / 0.2)
+invest:
+  workspace: ~/Documents/InVEST/T1_calibration   # outside LPES: InVEST writes many large intermediate files
+  t_ref: 28.1                   # PROVISIONAL: coolest AOI station (Bosch et al. 2021a method); depends on the measurement time
+  uhi_max: 10.3                 # PROVISIONAL: warmest minus coolest AOI station
+  green_area_cooling_distance: 100
+  exclude_stations: [Offline, Gone]   # status names instead of locations: sensors not reporting (19 + 2 of 84)
+  air_blending_candidates: [100, 200, 300, 500, 750, 1000]   # calibration runs (Task 1); 1500/2000 dropped: beyond literature range, no signal
+  air_blending_selected: 500    # no significant calibration signal -> literature/default value (DECISIONS.md 7b)
+
+# Task 2 – bivariate map: cooling deficit (1 − HM, InVEST) × residents aged 65+ (STATPOP hectares)
+task2:
+  heat_variable: hm          # InVEST output aggregated to hectares; "hm" -> axis = 1 − HM, or "tair"
+  elderly_columns: [BBM14, BBM15, BBM16, BBM17, BBM18, BBM19, BBW14, BBW15, BBW16, BBW17, BBW18, BBW19]   # 65+
+  protected_value: 3        # STATPOP data protection: true values 1-2 are published as 3
+  protected_replacement: 2  # expected true value of a published 3 (1, 2 or 3) -> 65+ share 21 % instead of 26.5 %
+  n_classes: 3               # tercile classification of each variable over residential hectares in the AOI
+
+# Task 3 – site selection: priority hectares (high deficit x many 65+) per Wohnviertel, combined with income
+task3:
+  tax_year: 2022
+  income_column: Reineinkommen Median      # median net income per tax assessment (CHF)
+  priority_class: 8                        # bivariate class 3 * 2 + 2 = high 65+ and high cooling deficit
+
+# Task 3 – BGI scenario "courtyard de-sealing" in Matthäus (DECISIONS.md 7g)
+scenario:
+  name: S1_courtyards
+  wov_id: "17"                  # Matthäus
+  candidate_class: befestigt.uebrige_befestigte.uebrige_befestigte
+  min_area_m2: 500              # smaller yards: a tree band would cover everything
+  max_street_contact: 0.30      # share of the perimeter touching road/sidewalk; above = street-facing yard, excluded
+  large_area_m2: 2000           # natural break; above: add a circulation-driven diagonal tree strip
+  band_m: 4                     # U-shaped tree band (east, west, north edges) = one AV tree circle
+  narrow_width_m: 12            # courtyard width (max. inscribed circle) below this -> narrow band, so that >= 4 m of lawn stays open
+  band_narrow_m: 2              # tree band in narrow courtyards
+  strip_m: 8                    # diagonal strip = two tree rows
+  opening_merge_m: 5            # street-contact segments closer than this form one entrance
+  tree_lucode: 5
+  lawn_lucode: 8                # park_garden
+  workspace: ~/Documents/InVEST/T3_S1_courtyards
+  air_blending_runs: [500, 200, 1000]   # 500 = main result; 200 / 1000 = sensitivity (DECISIONS 7c)
