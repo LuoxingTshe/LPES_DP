@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2310" height="1190" viewBox="0 0 2310 1190" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect id="Background" width="2310" height="1190" fill="#FFFFFF"/>
+<g id="Land-use data – 1981 and 2014 → 100 m rasters → forest (classes 50–54)">
+<rect id="Land-use data frame" x="20" y="20" width="980" height="510" rx="10" fill="#F6F6F4" stroke="#BDBDB8" stroke-width="1"/>
+<g id="Land-use data header"><text x="34" y="42.0" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" dominant-baseline="central"><tspan x="34" y="42.0">Land-use data</tspan></text><text x="34" y="64.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="34" y="64.0">1981 and 2014 → 100 m rasters → forest (classes 50–54)</tspan></text></g>
+<g id="Arealstatistik points 1981">
+<ellipse cx="105" cy="150" rx="82.5" ry="25.0" fill="#DCEAF8" stroke="#2F6DB5" stroke-width="1.2"/>
+<text x="105" y="141.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="105" y="141.9">Arealstatistik</tspan><tspan x="105" y="158.1">points 1981</tspan></text>
+</g>
+<g id="Points → 100 m grid">
+<rect x="220.0" y="127.0" width="150" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="295" y="141.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="295" y="141.9">Points →</tspan><tspan x="295" y="158.1">100 m grid</tspan></text>
+</g>
+<g id="LULC 1981 (72 classes)">
+<ellipse cx="485" cy="150" rx="80.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="485" y="141.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="485" y="141.9">LULC 1981</tspan><tspan x="485" y="158.1">(72 classes)</tspan></text>
+</g>
+<g id="Reclassify: forest = 50–54">
+<rect x="600.0" y="127.0" width="150" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="675" y="141.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="675" y="141.9">Reclassify:</tspan><tspan x="675" y="158.1">forest = 50–54</tspan></text>
+</g>
+<g id="Forest 1981">
+<ellipse cx="865" cy="150" rx="75.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="865" y="150.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="865" y="150.0">Forest 1981</tspan></text>
+</g>
+<g id="Arealstatistik points 2014">
+<ellipse cx="105" cy="330" rx="82.5" ry="25.0" fill="#DCEAF8" stroke="#2F6DB5" stroke-width="1.2"/>
+<text x="105" y="321.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="105" y="321.9">Arealstatistik</tspan><tspan x="105" y="338.1">points 2014</tspan></text>
+</g>
+<g id="Points → 100 m grid">
+<rect x="220.0" y="307.0" width="150" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="295" y="321.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="295" y="321.9">Points →</tspan><tspan x="295" y="338.1">100 m grid</tspan></text>
+</g>
+<g id="LULC 2014 (72 classes)">
+<ellipse cx="485" cy="330" rx="80.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="485" y="321.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="485" y="321.9">LULC 2014</tspan><tspan x="485" y="338.1">(72 classes)</tspan></text>
+</g>
+<g id="Reclassify: forest = 50–54">
+<rect x="600.0" y="307.0" width="150" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="675" y="321.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="675" y="321.9">Reclassify:</tspan><tspan x="675" y="338.1">forest = 50–54</tspan></text>
+</g>
+<g id="Forest 2014">
+<ellipse cx="865" cy="330" rx="75.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="865" y="330.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="865" y="330.0">Forest 2014</tspan></text>
+</g>
+</g>
+<g id="Fragmentation metrics – FG1 landscape; meff, ED, PD, LPI per unit and year">
+<rect id="Fragmentation metrics frame" x="1010" y="20" width="1280" height="510" rx="10" fill="#F6F6F4" stroke="#BDBDB8" stroke-width="1"/>
+<g id="Fragmentation metrics header"><text x="1024" y="42.0" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" dominant-baseline="central"><tspan x="1024" y="42.0">Fragmentation metrics</tspan></text><text x="1024" y="64.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="1024" y="64.0">FG1 landscape; meff, ED, PD, LPI per unit and year</tspan></text></g>
+<g id="swissTLMRegio roads, railways">
+<ellipse cx="1110" cy="240" rx="80.0" ry="25.0" fill="#DCEAF8" stroke="#2F6DB5" stroke-width="1.2"/>
+<text x="1110" y="231.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1110" y="231.9">swissTLMRegio</tspan><tspan x="1110" y="248.1">roads, railways</tspan></text>
+</g>
+<g id="Rasterise lines (no tunnels)">
+<rect x="1225.0" y="217.0" width="150" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1300" y="231.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1300" y="231.9">Rasterise lines</tspan><tspan x="1300" y="248.1">(no tunnels)</tspan></text>
+</g>
+<g id="Barrier lines">
+<ellipse cx="1490" cy="240" rx="80.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1490" y="240.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1490" y="240.0">Barrier lines</tspan></text>
+</g>
+<g id="Reclassify FG1: forest / barrier / other">
+<rect x="1395.0" y="127.0" width="190" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1490" y="141.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1490" y="141.9">Reclassify FG1:</tspan><tspan x="1490" y="158.1">forest / barrier / other</tspan></text>
+</g>
+<g id="Reclassify FG1: forest / barrier / other">
+<rect x="1395.0" y="307.0" width="190" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1490" y="321.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1490" y="321.9">Reclassify FG1:</tspan><tspan x="1490" y="338.1">forest / barrier / other</tspan></text>
+</g>
+<g id="Landscape 1981">
+<ellipse cx="1700" cy="150" rx="85.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1700" y="150.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1700" y="150.0">Landscape 1981</tspan></text>
+</g>
+<g id="Landscape 2014">
+<ellipse cx="1700" cy="330" rx="85.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1700" y="330.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1700" y="330.0">Landscape 2014</tspan></text>
+</g>
+<g id="swissBOUNDARIES3D, FOEN regions">
+<ellipse cx="1110" cy="480" rx="85.0" ry="25.0" fill="#DCEAF8" stroke="#2F6DB5" stroke-width="1.2"/>
+<text x="1110" y="471.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1110" y="471.9">swissBOUNDARIES3D,</tspan><tspan x="1110" y="488.1">FOEN regions</tspan></text>
+</g>
+<g id="Select units, dissolve, clip">
+<rect x="1225.0" y="457.0" width="150" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1300" y="471.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1300" y="471.9">Select units,</tspan><tspan x="1300" y="488.1">dissolve, clip</tspan></text>
+</g>
+<g id="Unit polygons: canton, 2 mun., 3 regions">
+<ellipse cx="1500" cy="480" rx="95.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1500" y="471.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1500" y="471.9">Unit polygons: canton,</tspan><tspan x="1500" y="488.1">2 mun., 3 regions</tspan></text>
+</g>
+<g id="meff (CBC): label patches on whole CH; Σ A·A_cmpl / A_total (raster masks)">
+<rect x="1855.0" y="76.0" width="240" height="58" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1975" y="90.0" font-size="12" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1975" y="90.0">meff (CBC): label patches on</tspan><tspan x="1975" y="105.0">whole CH; Σ A·A_cmpl / A_total</tspan><tspan x="1975" y="120.0">(raster masks)</tspan></text>
+</g>
+<g id="ED: forest edge length / unit area (m/ha) (pylandstats, vector clip)">
+<rect x="1855.0" y="156.0" width="240" height="58" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1975" y="170.0" font-size="12" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1975" y="170.0">ED: forest edge length</tspan><tspan x="1975" y="185.0">/ unit area (m/ha)</tspan><tspan x="1975" y="200.0">(pylandstats, vector clip)</tspan></text>
+</g>
+<g id="PD: number of patches / unit area × 100 (pylandstats, vector clip)">
+<rect x="1855.0" y="236.0" width="240" height="58" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1975" y="250.0" font-size="12" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1975" y="250.0">PD: number of patches</tspan><tspan x="1975" y="265.0">/ unit area × 100</tspan><tspan x="1975" y="280.0">(pylandstats, vector clip)</tspan></text>
+</g>
+<g id="LPI: largest patch / unit area × 100 (pylandstats, vector clip)">
+<rect x="1855.0" y="316.0" width="240" height="58" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1975" y="330.0" font-size="12" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1975" y="330.0">LPI: largest patch</tspan><tspan x="1975" y="345.0">/ unit area × 100</tspan><tspan x="1975" y="360.0">(pylandstats, vector clip)</tspan></text>
+</g>
+<g id="Mean patch area: forest area / patches (pylandstats, vector clip)">
+<rect x="1855.0" y="396.0" width="240" height="58" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1975" y="410.0" font-size="12" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1975" y="410.0">Mean patch area:</tspan><tspan x="1975" y="425.0">forest area / patches</tspan><tspan x="1975" y="440.0">(pylandstats, vector clip)</tspan></text>
+</g>
+<g id="meff 1981 / 2014">
+<ellipse cx="2195" cy="105" rx="85.0" ry="23.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2195" y="105.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2195" y="105.0">meff 1981 / 2014</tspan></text>
+</g>
+<g id="ED 1981 / 2014">
+<ellipse cx="2195" cy="185" rx="80.0" ry="23.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2195" y="185.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2195" y="185.0">ED 1981 / 2014</tspan></text>
+</g>
+<g id="PD 1981 / 2014">
+<ellipse cx="2195" cy="265" rx="80.0" ry="23.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2195" y="265.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2195" y="265.0">PD 1981 / 2014</tspan></text>
+</g>
+<g id="LPI 1981 / 2014">
+<ellipse cx="2195" cy="345" rx="80.0" ry="23.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2195" y="345.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2195" y="345.0">LPI 1981 / 2014</tspan></text>
+</g>
+<g id="Mean patch area 1981 / 2014">
+<ellipse cx="2195" cy="425" rx="80.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2195" y="416.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2195" y="416.9">Mean patch area</tspan><tspan x="2195" y="433.1">1981 / 2014</tspan></text>
+</g>
+</g>
+<g id="Drivers – 13 candidate predictors → logistic regression">
+<rect id="Drivers frame" x="20" y="600" width="580" height="515" rx="10" fill="#F6F6F4" stroke="#BDBDB8" stroke-width="1"/>
+<g id="Drivers header"><text x="34" y="622.0" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" dominant-baseline="central"><tspan x="34" y="622.0">Drivers</tspan></text><text x="34" y="644.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="34" y="644.0">13 candidate predictors → logistic regression</tspan></text></g>
+<g id="DHM25, TLMRegio water, STATPOP 2017, accessibility, building zones">
+<ellipse cx="165" cy="705" rx="130.0" ry="39.0" fill="#DCEAF8" stroke="#2F6DB5" stroke-width="1.2"/>
+<text x="165" y="690.0" font-size="12" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="165" y="690.0">DHM25, TLMRegio water,</tspan><tspan x="165" y="705.0">STATPOP 2017, accessibility,</tspan><tspan x="165" y="720.0">building zones</tspan></text>
+</g>
+<g id="Build 13 predictors (100 m grid)">
+<rect x="70.0" y="777.0" width="190" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="165" y="791.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="165" y="791.9">Build 13 predictors</tspan><tspan x="165" y="808.1">(100 m grid)</tspan></text>
+</g>
+<g id="Predictor stack">
+<ellipse cx="165" cy="875" rx="90.0" ry="23.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="165" y="875.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="165" y="875.0">Predictor stack</tspan></text>
+</g>
+<g id="Sample every 300 m; select by r, VIF, AIC">
+<rect x="315.0" y="850.0" width="210" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="420" y="866.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="420" y="866.9">Sample every 300 m;</tspan><tspan x="420" y="883.1">select by r, VIF, AIC</tspan></text>
+</g>
+<g id="Logistic regression">
+<rect x="320.0" y="932.0" width="200" height="46" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="420" y="955.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="420" y="955.0">Logistic regression</tspan></text>
+</g>
+<g id="Key drivers: OR, 95 % CI, AUC, Moran's I">
+<ellipse cx="420" cy="1040" rx="115.0" ry="27.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="420" y="1031.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="420" y="1031.9">Key drivers: OR, 95 % CI,</tspan><tspan x="420" y="1048.1">AUC, Moran's I</tspan></text>
+</g>
+</g>
+<g id="Forest loss (gain) – Change 1981–2014">
+<rect id="Forest loss (gain) frame" x="620" y="600" width="380" height="515" rx="10" fill="#F6F6F4" stroke="#BDBDB8" stroke-width="1"/>
+<g id="Forest loss (gain) header"><text x="634" y="622.0" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" dominant-baseline="central"><tspan x="634" y="622.0">Forest loss (gain)</tspan></text><text x="634" y="644.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="634" y="644.0">Change 1981–2014</tspan></text></g>
+<g id="Compare forest 1981 vs 2014">
+<rect x="715.0" y="675.0" width="190" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="810" y="691.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="810" y="691.9">Compare forest</tspan><tspan x="810" y="708.1">1981 vs 2014</tspan></text>
+</g>
+<g id="Change raster (gain / loss / stable)">
+<ellipse cx="810" cy="775" rx="100.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="810" y="766.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="810" y="766.9">Change raster</tspan><tspan x="810" y="783.1">(gain / loss / stable)</tspan></text>
+</g>
+<g id="Net change per region (Mittelland −, Alps +)">
+<rect x="630.0" y="835.0" width="170" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="715" y="851.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="715" y="851.9">Net change per region</tspan><tspan x="715" y="868.1">(Mittelland −, Alps +)</tspan></text>
+</g>
+<g id="Response: loss / gain">
+<ellipse cx="715" cy="945" rx="85.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="715" y="936.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="715" y="936.9">Response:</tspan><tspan x="715" y="953.1">loss / gain</tspan></text>
+</g>
+<g id="Map with biogeo regions">
+<rect x="820.0" y="835.0" width="170" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="905" y="851.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="905" y="851.9">Map with</tspan><tspan x="905" y="868.1">biogeo regions</tspan></text>
+</g>
+<g id="Forest change map">
+<ellipse cx="905" cy="945" rx="85.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="905" y="936.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="905" y="936.9">Forest change</tspan><tspan x="905" y="953.1">map</tspan></text>
+</g>
+</g>
+<g id="Fragmentation: edge vs interior – Binary erosion, 4-neighbour rule">
+<rect id="Fragmentation: edge vs interior frame" x="1020" y="600" width="780" height="515" rx="10" fill="#F6F6F4" stroke="#BDBDB8" stroke-width="1"/>
+<g id="Fragmentation: edge vs interior header"><text x="1034" y="622.0" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" dominant-baseline="central"><tspan x="1034" y="622.0">Fragmentation: edge vs interior</tspan></text><text x="1034" y="644.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="1034" y="644.0">Binary erosion, 4-neighbour rule</tspan></text></g>
+<g id="Binary erosion 1981">
+<rect x="1100.0" y="685.0" width="200" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1200" y="710.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1200" y="710.0">Binary erosion 1981</tspan></text>
+</g>
+<g id="Binary erosion 2014">
+<rect x="1460.0" y="685.0" width="200" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1560" y="710.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1560" y="710.0">Binary erosion 2014</tspan></text>
+</g>
+<g id="Edge / interior 1981">
+<ellipse cx="1200" cy="790" rx="100.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1200" y="790.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1200" y="790.0">Edge / interior 1981</tspan></text>
+</g>
+<g id="Edge / interior 2014">
+<ellipse cx="1560" cy="790" rx="100.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1560" y="790.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1560" y="790.0">Edge / interior 2014</tspan></text>
+</g>
+<g id="Summarise per unit; transitions 1981 → 2014">
+<rect x="1265.0" y="845.0" width="230" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1380" y="861.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1380" y="861.9">Summarise per unit;</tspan><tspan x="1380" y="878.1">transitions 1981 → 2014</tspan></text>
+</g>
+<g id="Edge / interior ratio">
+<ellipse cx="1380" cy="950" rx="105.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1380" y="950.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1380" y="950.0">Edge / interior ratio</tspan></text>
+</g>
+</g>
+<g id="Ecosystem service implications – Trade-offs, outlook, planning">
+<rect id="Ecosystem service implications frame" x="1850" y="600" width="440" height="515" rx="10" fill="#F6F6F4" stroke="#BDBDB8" stroke-width="1"/>
+<g id="Ecosystem service implications header"><text x="1864" y="622.0" font-size="15" font-weight="700" fill="#1F1F1F" text-anchor="start" dominant-baseline="central"><tspan x="1864" y="622.0">Ecosystem service implications</tspan></text><text x="1864" y="644.0" font-size="12" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="1864" y="644.0">Trade-offs, outlook, planning</tspan></text></g>
+<g id="Interpret with Vanneste et al. 2024, Fig. 1">
+<rect x="1860.0" y="695.0" width="200" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="1960" y="711.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1960" y="711.9">Interpret with Vanneste</tspan><tspan x="1960" y="728.1">et al. 2024, Fig. 1</tspan></text>
+</g>
+<g id="ES and biodiversity implications">
+<ellipse cx="1960" cy="800" rx="100.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="1960" y="791.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="1960" y="791.9">ES and biodiversity</tspan><tspan x="1960" y="808.1">implications</tspan></text>
+</g>
+<g id="Extrapolate 20 years">
+<rect x="2090.0" y="695.0" width="180" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="2180" y="711.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2180" y="711.9">Extrapolate</tspan><tspan x="2180" y="728.1">20 years</tspan></text>
+</g>
+<g id="Outlook ≈ 2034">
+<ellipse cx="2180" cy="800" rx="90.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2180" y="800.0" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2180" y="800.0">Outlook ≈ 2034</tspan></text>
+</g>
+<g id="Infographic: meff → edge → driver → planning">
+<rect x="1955.0" y="875.0" width="230" height="50" rx="6" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="2070" y="891.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2070" y="891.9">Infographic: meff → edge</tspan><tspan x="2070" y="908.1">→ driver → planning</tspan></text>
+</g>
+<g id="Planning recommendation">
+<ellipse cx="2070" cy="985" rx="105.0" ry="25.0" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="2070" y="976.9" font-size="13" font-weight="400" fill="#1F1F1F" text-anchor="middle" dominant-baseline="central"><tspan x="2070" y="976.9">Planning</tspan><tspan x="2070" y="993.1">recommendation</tspan></text>
+</g>
+</g>
+<g id="Connectors">
+<g><path d="M 187.5 150.0 L 211.0 150.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="219.0,150.0 211.0,154.0 211.0,146.0" fill="#6B6B6B"/></g>
+<g><path d="M 370.0 150.0 L 396.0 150.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="404.0,150.0 396.0,154.0 396.0,146.0" fill="#6B6B6B"/></g>
+<g><path d="M 565.0 150.0 L 591.0 150.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="599.0,150.0 591.0,154.0 591.0,146.0" fill="#6B6B6B"/></g>
+<g><path d="M 750.0 150.0 L 781.0 150.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="789.0,150.0 781.0,154.0 781.0,146.0" fill="#6B6B6B"/></g>
+<g><path d="M 187.5 330.0 L 211.0 330.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="219.0,330.0 211.0,334.0 211.0,326.0" fill="#6B6B6B"/></g>
+<g><path d="M 370.0 330.0 L 396.0 330.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="404.0,330.0 396.0,334.0 396.0,326.0" fill="#6B6B6B"/></g>
+<g><path d="M 565.0 330.0 L 591.0 330.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="599.0,330.0 591.0,334.0 591.0,326.0" fill="#6B6B6B"/></g>
+<g><path d="M 750.0 330.0 L 781.0 330.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="789.0,330.0 781.0,334.0 781.0,326.0" fill="#6B6B6B"/></g>
+<g><path d="M 1190.0 240.0 L 1216.0 240.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1224.0,240.0 1216.0,244.0 1216.0,236.0" fill="#6B6B6B"/></g>
+<g><path d="M 1375.0 240.0 L 1401.0 240.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1409.0,240.0 1401.0,244.0 1401.0,236.0" fill="#6B6B6B"/></g>
+<g><path d="M 1585.0 150.0 L 1606.0 150.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1614.0,150.0 1606.0,154.0 1606.0,146.0" fill="#6B6B6B"/></g>
+<g><path d="M 1585.0 330.0 L 1606.0 330.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1614.0,330.0 1606.0,334.0 1606.0,326.0" fill="#6B6B6B"/></g>
+<g><path d="M 1195.0 480.0 L 1216.0 480.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1224.0,480.0 1216.0,484.0 1216.0,476.0" fill="#6B6B6B"/></g>
+<g><path d="M 1375.0 480.0 L 1396.0 480.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1404.0,480.0 1396.0,484.0 1396.0,476.0" fill="#6B6B6B"/></g>
+<g><path d="M 1490.0 215.0 L 1490.0 182.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1490.0,174.0 1494.0,182.0 1486.0,182.0" fill="#6B6B6B"/></g>
+<g><path d="M 1490.0 265.0 L 1490.0 298.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1490.0,306.0 1486.0,298.0 1494.0,298.0" fill="#6B6B6B"/></g>
+<g><path d="M 485.0 125.0 L 485.0 92.0 L 1490.0 92.0 L 1490.0 118.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1490.0,126.0 1486.0,118.0 1494.0,118.0" fill="#6B6B6B"/></g>
+<g><path d="M 485.0 355.0 L 485.0 400.0 L 954.0 400.0 A 6 6 0 0 1 966.0 400.0 L 969.0 400.0 A 6 6 0 0 1 981.0 400.0 L 1490.0 400.0 L 1490.0 362.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1490.0,354.0 1494.0,362.0 1486.0,362.0" fill="#6B6B6B"/></g>
+<g><path d="M 1785.0 150.0 L 1820.0 150.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/></g>
+<g><path d="M 1785.0 330.0 L 1820.0 330.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/></g>
+<g><path d="M 1595.0 480.0 L 1820.0 480.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/></g>
+<g><path d="M 1820.0 105.0 L 1846.0 105.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1854.0,105.0 1846.0,109.0 1846.0,101.0" fill="#6B6B6B"/></g>
+<g><path d="M 2095.0 105.0 L 2101.0 105.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2109.0,105.0 2101.0,109.0 2101.0,101.0" fill="#6B6B6B"/></g>
+<g><path d="M 1820.0 185.0 L 1846.0 185.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1854.0,185.0 1846.0,189.0 1846.0,181.0" fill="#6B6B6B"/></g>
+<g><path d="M 2095.0 185.0 L 2106.0 185.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2114.0,185.0 2106.0,189.0 2106.0,181.0" fill="#6B6B6B"/></g>
+<g><path d="M 1820.0 265.0 L 1846.0 265.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1854.0,265.0 1846.0,269.0 1846.0,261.0" fill="#6B6B6B"/></g>
+<g><path d="M 2095.0 265.0 L 2106.0 265.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2114.0,265.0 2106.0,269.0 2106.0,261.0" fill="#6B6B6B"/></g>
+<g><path d="M 1820.0 345.0 L 1846.0 345.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1854.0,345.0 1846.0,349.0 1846.0,341.0" fill="#6B6B6B"/></g>
+<g><path d="M 2095.0 345.0 L 2106.0 345.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2114.0,345.0 2106.0,349.0 2106.0,341.0" fill="#6B6B6B"/></g>
+<g><path d="M 1820.0 425.0 L 1846.0 425.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1854.0,425.0 1846.0,429.0 1846.0,421.0" fill="#6B6B6B"/></g>
+<g><path d="M 2095.0 425.0 L 2106.0 425.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2114.0,425.0 2106.0,429.0 2106.0,421.0" fill="#6B6B6B"/></g>
+<g><path d="M 1820.0 105.0 L 1820.0 650.0 L 1200.0 650.0 L 1200.0 685.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/></g>
+<g><path d="M 1560.0 650.0 L 1560.0 676.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1560.0,684.0 1556.0,676.0 1564.0,676.0" fill="#6B6B6B"/></g>
+<g><path d="M 940.0 150.0 L 975.0 150.0 L 975.0 655.0 L 870.0 655.0 L 870.0 666.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="870.0,674.0 866.0,666.0 874.0,666.0" fill="#6B6B6B"/></g>
+<g><path d="M 940.0 330.0 L 960.0 330.0 L 960.0 640.0 L 840.0 640.0 L 840.0 666.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="840.0,674.0 836.0,666.0 844.0,666.0" fill="#6B6B6B"/></g>
+<g><path d="M 810.0 725.0 L 810.0 741.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="810.0,749.0 806.0,741.0 814.0,741.0" fill="#6B6B6B"/></g>
+<g><path d="M 810.0 800.0 L 715.0 815.0 L 715.0 826.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="715.0,834.0 711.0,826.0 719.0,826.0" fill="#6B6B6B"/></g>
+<g><path d="M 810.0 800.0 L 905.0 815.0 L 905.0 826.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="905.0,834.0 901.0,826.0 909.0,826.0" fill="#6B6B6B"/></g>
+<g><path d="M 715.0 885.0 L 715.0 911.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="715.0,919.0 711.0,911.0 719.0,911.0" fill="#6B6B6B"/></g>
+<g><path d="M 905.0 885.0 L 905.0 911.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="905.0,919.0 901.0,911.0 909.0,911.0" fill="#6B6B6B"/></g>
+<g><path d="M 165.0 744.0 L 165.0 768.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="165.0,776.0 161.0,768.0 169.0,768.0" fill="#6B6B6B"/></g>
+<g><path d="M 165.0 823.0 L 165.0 843.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="165.0,851.0 161.0,843.0 169.0,843.0" fill="#6B6B6B"/></g>
+<g><path d="M 255.0 875.0 L 306.0 875.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="314.0,875.0 306.0,879.0 306.0,871.0" fill="#6B6B6B"/></g>
+<g><path d="M 630.0 945.0 L 570.0 945.0 L 570.0 875.0 L 534.0 875.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="526.0,875.0 534.0,871.0 534.0,879.0" fill="#6B6B6B"/></g>
+<g><path d="M 420.0 900.0 L 420.0 923.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="420.0,931.0 416.0,923.0 424.0,923.0" fill="#6B6B6B"/></g>
+<g><path d="M 420.0 978.0 L 420.0 1004.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="420.0,1012.0 416.0,1004.0 424.0,1004.0" fill="#6B6B6B"/></g>
+<g><path d="M 1200.0 735.0 L 1200.0 756.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1200.0,764.0 1196.0,756.0 1204.0,756.0" fill="#6B6B6B"/></g>
+<g><path d="M 1560.0 735.0 L 1560.0 756.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1560.0,764.0 1556.0,756.0 1564.0,756.0" fill="#6B6B6B"/></g>
+<g><path d="M 1200.0 815.0 L 1321.2 843.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1329.0,844.8 1320.3,846.9 1322.1,839.1" fill="#6B6B6B"/></g>
+<g><path d="M 1560.0 815.0 L 1438.8 843.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1431.0,844.8 1437.9,839.1 1439.7,846.9" fill="#6B6B6B"/></g>
+<g><path d="M 1380.0 895.0 L 1380.0 916.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1380.0,924.0 1376.0,916.0 1384.0,916.0" fill="#6B6B6B"/></g>
+<g><path d="M 1485.0 950.0 L 1835.0 950.0 L 1835.0 665.0 L 2180.0 665.0 L 2180.0 686.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2180.0,694.0 2176.0,686.0 2184.0,686.0" fill="#6B6B6B"/></g>
+<g><path d="M 1960.0 665.0 L 1960.0 686.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1960.0,694.0 1956.0,686.0 1964.0,686.0" fill="#6B6B6B"/></g>
+<g><path d="M 1960.0 745.0 L 1960.0 766.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="1960.0,774.0 1956.0,766.0 1964.0,766.0" fill="#6B6B6B"/></g>
+<g><path d="M 2180.0 745.0 L 2180.0 766.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2180.0,774.0 2176.0,766.0 2184.0,766.0" fill="#6B6B6B"/></g>
+<g><path d="M 1960.0 825.0 L 2003.6 868.6" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2009.3,874.3 2000.8,871.5 2006.5,865.8" fill="#6B6B6B"/></g>
+<g><path d="M 2180.0 825.0 L 2136.4 868.6" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2130.7,874.3 2133.5,865.8 2139.2,871.5" fill="#6B6B6B"/></g>
+<g><path d="M 2070.0 925.0 L 2070.0 951.0" fill="none" stroke="#6B6B6B" stroke-width="1.2"/><polygon points="2070.0,959.0 2066.0,951.0 2074.0,951.0" fill="#6B6B6B"/></g>
+<text x="1828" y="553.1" font-size="11" font-weight="400" fill="#555555" text-anchor="start" dominant-baseline="central"><tspan x="1828" y="553.1">Landscape 1981 / 2014</tspan><tspan x="1828" y="566.9">+ unit polygons</tspan></text>
+</g>
+<g id="Legend">
+<ellipse cx="57" cy="1155" rx="17" ry="11" fill="#DCEAF8" stroke="#2F6DB5" stroke-width="1.2"/>
+<text x="84" y="1155.0" font-size="12" font-weight="400" fill="#333333" text-anchor="start" dominant-baseline="central"><tspan x="84" y="1155.0">Input data</tspan></text>
+<rect x="214" y="1144" width="34" height="22" rx="4" fill="#FFF1C2" stroke="#B58900" stroke-width="1.2"/>
+<text x="258" y="1155.0" font-size="12" font-weight="400" fill="#333333" text-anchor="start" dominant-baseline="central"><tspan x="258" y="1155.0">Processing step</tspan></text>
+<ellipse cx="435" cy="1155" rx="17" ry="11" fill="#DDF0D5" stroke="#3B7A2A" stroke-width="1.2"/>
+<text x="462" y="1155.0" font-size="12" font-weight="400" fill="#333333" text-anchor="start" dominant-baseline="central"><tspan x="462" y="1155.0">Output</tspan></text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMzUzZDU5OC0wN2E3LTQ5YmEtYjQ2Ny1kZGZiN2NhZDhlZDMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaChFb3aulcFkZhlv6Xt+h04AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMmUyYmJkYy0wMzZjLTQ1NzYtOWJlYy1mODk2YWI4OWUxYWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoayfeFHOvHjOLFL8AfXhDYwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzmPoYdCO32KPVruO+XSBTtEyFqArs8gIQVAaz6CaWdekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNU5eQihocuKnoqHATL6M/gAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIZr6lqLkVX5a1kYwDmK4VqkN200w7OtIT3qI03+R/VHZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYicZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMzNTNkNTk4LTA3YTctNDliYS1iNDY3LWRkZmI3Y2FkOGVkMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNjYzEwODQ3LTI5N2MtNDZlNS05ZTg0LWNkYWI1NDEyMmRlZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDOY+hh0I7fYo9Wu475dIFO0TIWoCuzyAhBUBrPoJpZ16JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSg+xeO1nGc/RnszditxWXG4nMFlSwsLt0iZXsmX5rEmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggyqXqUFkslee/TVw1FtuyJbApCfoHu7Q1f8aC+1VfNNZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOb9gDr9N4dBy0qe4ufiCQ5aPrCmzB808W/bGnukXuuABpV4k6wXIMd8I5ysKmtFHoS8Z3PvrFnPOEAwiWiO1BE=</c2pa:manifest></metadata></svg>

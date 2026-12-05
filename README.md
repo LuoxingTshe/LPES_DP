@@ -1,19 +1,22 @@
 # LPES – Computational Approaches (HS26)
 
-每个 Exercise 采用相同的结构：
+Each exercise uses the same folder structure:
 
-| 文件夹 | 内容 |
+| Folder | Content |
 |---|---|
-| I_brief | 作业说明 (script) + 对应讲座 PDF |
-| II_literature | 指定文献 |
-| III_data_raw | 原始数据，**只读，不要改** |
-| IV_data_processed | 裁剪、栅格化、重分类后的中间数据 (.tif / .gpkg) |
-| V_scripts | Python/R 脚本、notebook 或 QGIS .model3 / ArcGIS .tbx（提交物） |
-| VI_outputs | maps / figures / tables 最终结果 |
-| VII_portfolio | 作品集排版文件 |
+| `I_brief` | Exercise script and lecture slides |
+| `II_literature` | Assigned literature |
+| `III_data_raw` | Raw data, **read-only** (not in the repository) |
+| `IV_data_processed` | Clipped, rasterised and reclassified intermediate data |
+| `V_scripts` | Scripts (submission) |
+| `VI_outputs` | Final maps, figures and tables |
+| `VII_portfolio` | Portfolio slides |
 
-- Exercise_I_Forest_Fragmentation — 伯尔尼州森林破碎化与森林损失驱动因子
-- Exercise_II_Urban_Heat_BGI — 城市热岛与蓝绿基础设施（巴塞尔）
+Exercises:
 
-文件命名建议：`T{任务号}_{内容}_{时间}_{尺度}.ext`，例如 `T2_forest_AS97_BE.tif`。
-# LPES_DP
+- [`Exercise_I_Forest_Fragmentation`](Exercise_I_Forest_Fragmentation/README.md) — forest fragmentation and drivers of forest change in the Canton of Bern (Python pipeline; see its README for how to run it and the reasoning behind each choice)
+- `Exercise_II_Urban_Heat_BGI` — urban heat and blue-green infrastructure in Basel (InVEST Urban Cooling)
+- `Exercise_III_PV_Siting` — multi-criteria siting of ground-mounted PV in the Canton of Bern
+- `Exercise_IV` — hedgehog habitat connectivity around Zürich Oerlikon (least-cost paths)
+
+File naming convention: `T{task}_{content}_{time}_{scale}.ext`, e.g. `T2_forest_AS97_BE.tif`.

@@ -9,10 +9,10 @@ from pathlib import Path
 import argparse
 import yaml
 
-from V_scripts import t1_grid, t2_metrics, t3_edge, t4_drivers, t5_maps
+from V_scripts import t1_grid, t2_metrics, t3_edge, t4_drivers, t5_maps, t6_infographic
 
 HERE = Path(__file__).resolve().parent
-STAGES = {1: t1_grid, 2: t2_metrics, 3: t3_edge, 4: t4_drivers, 5: t5_maps}
+STAGES = {1: t1_grid, 2: t2_metrics, 3: t3_edge, 4: t4_drivers, 5: t5_maps, 6: t6_infographic}
 
 
 def load_cfg(path=HERE / "cfg.yaml"):

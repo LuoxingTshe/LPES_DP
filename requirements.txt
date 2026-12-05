@@ -10,5 +10,8 @@ esda
 libpysal
 matplotlib
 matplotlib-scalebar
+python-pptx
 pyyaml
 ipykernel
+scikit-image
+networkx

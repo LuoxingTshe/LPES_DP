@@ -5,6 +5,10 @@ paths:
   tables: VI_outputs/tables
   figures: VI_outputs/figures
   maps: VI_outputs/maps
+  portfolio: VII_portfolio
+
+# portfolio deck that stage 6 writes the infographic slide into (inside paths.portfolio)
+portfolio_deck: LPES_CA_Portfolio_E1_filled.pptx
 
 files:
   lulc: LULC Data - Arealstatistik/arealstatistik-zeitreihe_2056.gpkg

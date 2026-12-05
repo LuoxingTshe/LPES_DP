@@ -7,8 +7,9 @@ __pycache__/
 # Raw datasets
 **/III_data_raw/
 
-# Exercises temporarily excluded
-/Exercise_II_Urban_Heat_BGI/
-
 # System
 .DS_Store
+
+# Installers
+_install/
+_to_delete/
