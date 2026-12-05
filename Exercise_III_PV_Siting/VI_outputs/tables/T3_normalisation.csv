@@ -1,0 +1,9 @@
+criterion,label,method,x0_score0,x1_score1,nodata_pct,mean_score,share_score0_pct,share_score1_pct
+C1_yield,winter yield (GWh/ha),linear,0.12,1.0,0.0,0.354,0.0,5.442
+C2_grid,distance to substation (m),linear,10000.0,0.0,0.0,0.551,4.784,0.003
+C3_access,distance to main access road (m),linear,3000.0,0.0,0.0,0.841,0.247,13.384
+C4_protection,"federal protection interest (0 none, 1 low, 2 medium, 3 high)",classes,,,0.0,0.255,63.48,8.672
+C5_biodiversity,biodiversity index (SDM),percentile,0.607,0.381,0.0,0.612,1.001,1.002
+C6_wildness,wilderness (4 urban - 20 wild),linear,20.0,4.0,0.01,0.709,0.017,1.227
+C7_acceptance,social acceptance,percentile,0.269,0.639,0.12,0.451,1.115,0.999
+C8_ground,unfavourable ground (1 = yes),classes,,,0.0,0.98,2.012,97.988

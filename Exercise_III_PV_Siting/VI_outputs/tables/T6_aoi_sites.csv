@@ -1,0 +1,4 @@
+scenario,sites_in_aoi,site_area_ha,gwh_per_ha,C1_yield,C2_grid,C3_access,C4_protection,C5_biodiversity,C6_wildness,C7_acceptance,C8_ground
+A,6,34.75,0.8,0.76,0.82,0.94,0.07,0.61,0.76,0.48,1.0
+B,5,73.25,0.66,0.62,0.74,0.66,0.68,0.86,0.67,0.4,1.0
+C,3,109.0,0.37,0.29,0.93,0.97,0.08,0.42,0.83,0.85,1.0

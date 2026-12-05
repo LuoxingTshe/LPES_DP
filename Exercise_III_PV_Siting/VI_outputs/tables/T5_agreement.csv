@@ -1,0 +1,9 @@
+item,ha,pct,of
+candidate area inside ARE areas,33946.0,45.35,candidate area
+ARE areas that we exclude,11953.25,26.04,ARE areas
+top 50 sites A inside ARE areas,752.75,74.42,site area
+top 50 sites A with >= 50 % inside ARE,,76.0,sites (count share)
+top 50 sites B inside ARE areas,436.75,66.78,site area
+top 50 sites B with >= 50 % inside ARE,,64.0,sites (count share)
+top 50 sites C inside ARE areas,155.25,26.03,site area
+top 50 sites C with >= 50 % inside ARE,,18.0,sites (count share)

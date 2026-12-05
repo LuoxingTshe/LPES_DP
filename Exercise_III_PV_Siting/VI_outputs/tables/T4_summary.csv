@@ -1,0 +1,4 @@
+scenario,name,threshold,sites_ge_5ha,top_area_ha,top_median_area_ha,top_mean_suit,top_min_suit,top_winter_gwh,top_gwh_per_ha,top_national_interest,top_in_are_pct,mean_C1_yield,mean_C2_grid,mean_C3_access,mean_C4_protection,mean_C5_biodiversity,mean_C6_wildness,mean_C7_acceptance,mean_C8_ground
+A,energy first (NRG),0.644,271,1011.5,12.375,0.719,0.704,996.234,0.985,44,74.419,0.896,0.647,0.813,0.544,0.631,0.587,0.31,0.993
+B,nature and landscape first (ESS),0.623,152,654.0,8.625,0.677,0.659,442.098,0.676,27,66.781,0.619,0.667,0.865,0.691,0.773,0.679,0.456,0.998
+C,social acceptance first (SOC),0.642,211,596.5,8.875,0.726,0.699,204.107,0.342,10,26.027,0.252,0.811,0.972,0.182,0.495,0.886,0.875,1.0

@@ -1,0 +1,4 @@
+scenario,name,blocks,C1_yield,C2_grid,C3_access,C8_ground,C4_protection,C5_biodiversity,C6_wildness,C7_acceptance
+A,energy first (NRG),E 0.70 / N 0.15 / S 0.15,0.35,0.17,0.11,0.07,0.05,0.05,0.05,0.15
+B,nature and landscape first (ESS),E 0.35 / N 0.50 / S 0.15,0.17,0.09,0.06,0.03,0.17,0.17,0.16,0.15
+C,social acceptance first (SOC),E 0.35 / N 0.15 / S 0.50,0.17,0.09,0.06,0.03,0.05,0.05,0.05,0.5

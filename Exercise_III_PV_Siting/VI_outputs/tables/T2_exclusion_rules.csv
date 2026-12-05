@@ -1,0 +1,32 @@
+group,rule,source,filter,buffer_m,area_ha,pct_canton,unique_ha,note
+1,building_zone,bauzone,,0,26330.5,4.4,5638.25,
+1,settlement_outside_bz,statpop_bewohnte_hektare,BBTOT >= 10,0,23826.0,3.98,3298.25,* proxy for groups of buildings outside building zones
+1,motorway,tlm_strasse,"OBJEKTART IN (0, 1, 2, 3, 5, 6, 21) AND KUNSTBAUTE <> 1000",0,1548.0,0.26,218.25,"motorways, expressways, ramps; no extra buffer"
+1,railway,tlm_eisenbahn,KUNSTBAUTE <> 800 AND AUSSER_BETRIEB = 1,0,5925.0,0.99,1065.5,railway lines in service; no extra buffer
+1,leisure_area,tlm_freizeitareal,,0,961.25,0.16,36.0,
+1,water,tlm_bodenbedeckung,"OBJEKTART IN (5, 10)",0,15675.0,2.62,284.25,
+1,forest,tlm_bodenbedeckung,"OBJEKTART IN (6, 12, 13, 14)",0,177306.75,29.64,0.0,
+1,wooded_pasture,landwirtschaftliche_nutzungsflaechen,nutzung_de = 'Waldweiden (ohne bewaldete Fläche)',0,2949.25,0.49,598.75,Wytweiden count as forest (ARE 1.3)
+2,moor_landscape,moorlandschaft,,0,21485.0,3.59,2386.75,
+2,raised_bog,hochmoor,,0,682.0,0.11,10.5,
+2,fen,flachmoor,,0,4821.75,0.81,582.0,
+2,floodplain,auengebiet,,0,5305.5,0.89,16.75,
+2,amphibian_site,amphibien_laichgebiet,,0,3265.5,0.55,107.5,
+2,dry_meadow,trockenwiesenweiden,,0,4445.0,0.74,1716.5,
+2,waterbird_reserve,wasserzugvogelreservat,,0,3043.25,0.51,39.75,
+2,groundwater_s1,grundwasserschutzzone_s1_s2_sh_areale,typ = 'S1',0,293.5,0.05,0.0,
+3,wildlife_corridor,wildtierkorridore_ueberregional,,0,10165.75,1.7,1150.25,
+3,groundwater_s2_area,grundwasserschutzzone_s1_s2_sh_areale,"typ IN ('S2', 'Areal', 'ZukuenftigeZoneS1', 'ZukuenftigeZoneS2')",0,6091.25,1.02,665.25,* planned S1/S2 treated like S2 (no ARE rule)
+3,forest_reserve,waldreservate,,0,15238.25,2.55,1039.75,
+3,forest_distance_30m,tlm_bodenbedeckung,"OBJEKTART IN (6, 12, 13, 14)",30,270776.0,45.26,33559.0,
+3,lake_shore_20m,tlm_bodenbedeckung,OBJEKTART = 10,20,15037.25,2.51,117.75,lake Gewaesserraum (ARE 3.1.4)
+3,unesco_natural,unesco_natural,,0,35561.25,5.94,76.75,
+3,unesco_cultural_core,unesco_cultural,type_de = 'Welterbestätte',0,99.25,0.02,1.5,
+3,bln,bln_landschaften,,0,90531.25,15.13,7107.25,
+3,isos_500m,isos_settlements,,500,13982.75,2.34,1811.5,
+3,crop_rotation_area,fruchtfolgeflaechen,,0,83301.5,13.92,60938.0,
+4,slope_gt_40,T1_slope_deg.tif,> 40,0,44883.75,7.5,3621.5,
+4,winter_yield_kwp_lt_300,T1_pv_winter_kwhkwp.tif,< 300,0,128653.75,21.51,2953.25,
+4,winter_yield_ha_lt_0.12,T1_yield_winter_gwh_ha.tif,< 0.12,0,172446.0,28.83,15696.5,
+4,unsuitable_ground,tlm_bodenbedeckung,"OBJEKTART IN (3, 7, 9, 15)",0,41187.25,6.88,3256.75,"boulders, scree, glacier, snowfield / dead ice"
+4,no_access,T1_access_remote.tif,== 1,0,39597.75,6.62,1208.5,

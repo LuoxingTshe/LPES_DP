@@ -1,0 +1,7 @@
+key_figure,cells,ha,pct_canton,pct_of_candidate,pct_of_are
+Canton area,2392995,598248.75,100.0,,
+Excluded area,2093568,523392.0,87.49,,
+Remaining candidate area,299427,74856.75,12.51,,
+ARE areas worth examining,183597,45899.25,7.67,,
+Candidate area inside ARE areas,135784,33946.0,5.67,45.35,73.96
+ARE areas that we exclude,47813,11953.25,2.0,,26.04

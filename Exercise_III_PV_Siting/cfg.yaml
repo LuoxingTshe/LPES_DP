@@ -1,0 +1,157 @@
+# Exercise III – parameters. All paths are relative to this file.
+paths:
+  raw: III_data_raw
+  processed: IV_data_processed
+  tables: VI_outputs/tables
+  figures: VI_outputs/figures
+  maps: VI_outputs/maps
+  portfolio: VII_portfolio
+
+files:
+  gdb: pv_siting_geodatabase.gdb
+  # BFE solar irradiation, download yourself (see data dictionary), unzip into III_data_raw
+  irradiation_75: Einstrahlung_Neigung_75.gpkg   # unzipped from solarenergie-einstrahlung_75_grad_2056.gpkg.zip
+  irradiation_30: solarenergie-einstrahlung_30_grad_2056.gpkg   # optional (yearly production)
+
+grid:
+  res: 50            # m, snap_raster
+  crs: EPSG:2056
+  template: canton_mask   # canton area for all % figures (script Task 2)
+
+sites:
+  threshold_pct: 90  # per scenario: cells >= P90 of the suitability inside the candidate area (equal area per scenario)
+  min_cells: 20      # 5 ha at 50 m
+  top_n: 50
+  national_interest_gwh: 5   # winter production Oct-Mar (Art. 9a EnV, ARE 4.4)
+  recommended: B     # final site raster T4_final_sites.tif = top 50 of this scenario (decided 2026-12-05)
+  connectivity: 8    # D8: diagonal neighbours belong to the same site (ARE also merges patches up to 100 m apart)
+
+window_margin: 20     # cells (1 km) around the canton = extent of the dem; all T1+ rasters use this window
+
+# Stage 1: winter yield per ha (ARE ch. 2.1.4): E = PV_winter_75 * efficiency * GCR / cos(slope) / 100
+yield:
+  efficiency: 0.24    # kW/m2, best modules on the market (ARE 2.1.4 b)
+
+# Stage 1: access (ARE ch. 2.4, Table 3). swissTLM3D codes: Appendix B of the data dictionary.
+# Railway stations and cable-car stations are not in the geodatabase, so only roads are used.
+access:
+  main_codes: [0, 1, 2, 3, 5, 6, 8, 9, 10, 11, 20, 21]   # roads >= 3 m (with BELAGSART = 100, hard surface)
+  alt_codes: [0, 1, 2, 3, 5, 6, 8, 9, 10, 11, 15, 18, 20, 21]  # roads >= 2 m, any surface
+  main_max_m: 3000
+  alt_max_m: 500
+road_tunnel: 1000     # KUNSTBAUTE of road tunnels (longest 3.3 km)
+rail_tunnel: 800      # KUNSTBAUTE of rail tunnels (longest 19.5 km)
+
+# Stage 2: exclusion. A cell is excluded by the first group (1 -> 4) whose rule hits it.
+# Vector rule: layer + optional SQL where + buffer_m. Polygons: cell centre inside; lines and points: all touched cells.
+# Raster rule: a T1 raster compared with a value. '*' in note = deviation from ARE.
+exclusion:
+  groups:
+    1: not considered (ARE 1.3)
+    2: no balancing of interests (ARE Table 7)
+    3: excluded in principle (ARE Table 7)
+    4: technically unsuitable (ARE Table 3)
+  rules:
+    # 1 - not considered
+    - {name: building_zone, group: 1, layer: bauzone}
+    - {name: settlement_outside_bz, group: 1, layer: statpop_bewohnte_hektare, where: "BBTOT >= 10", hectare: true, note: "* proxy for groups of buildings outside building zones"}
+    - {name: motorway, group: 1, layer: tlm_strasse, where: "OBJEKTART IN (0, 1, 2, 3, 5, 6, 21) AND KUNSTBAUTE <> 1000", note: "motorways, expressways, ramps; no extra buffer"}
+    - {name: railway, group: 1, layer: tlm_eisenbahn, where: "KUNSTBAUTE <> 800 AND AUSSER_BETRIEB = 1", note: "railway lines in service; no extra buffer"}
+    - {name: leisure_area, group: 1, layer: tlm_freizeitareal}
+    - {name: water, group: 1, layer: tlm_bodenbedeckung, where: "OBJEKTART IN (5, 10)"}
+    - {name: forest, group: 1, layer: tlm_bodenbedeckung, where: "OBJEKTART IN (6, 12, 13, 14)"}
+    - {name: wooded_pasture, group: 1, layer: landwirtschaftliche_nutzungsflaechen, where: "nutzung_de = 'Waldweiden (ohne bewaldete Fläche)'", note: "Wytweiden count as forest (ARE 1.3)"}
+    # 2 - no balancing of interests
+    - {name: moor_landscape, group: 2, layer: moorlandschaft}
+    - {name: raised_bog, group: 2, layer: hochmoor}
+    - {name: fen, group: 2, layer: flachmoor}
+    - {name: floodplain, group: 2, layer: auengebiet}
+    - {name: amphibian_site, group: 2, layer: amphibien_laichgebiet}
+    - {name: dry_meadow, group: 2, layer: trockenwiesenweiden}
+    - {name: waterbird_reserve, group: 2, layer: wasserzugvogelreservat}
+    - {name: groundwater_s1, group: 2, layer: grundwasserschutzzone_s1_s2_sh_areale, where: "typ = 'S1'"}
+    # 3 - excluded in principle
+    - {name: wildlife_corridor, group: 3, layer: wildtierkorridore_ueberregional}
+    - {name: groundwater_s2_area, group: 3, layer: grundwasserschutzzone_s1_s2_sh_areale, where: "typ IN ('S2', 'Areal', 'ZukuenftigeZoneS1', 'ZukuenftigeZoneS2')", note: "* planned S1/S2 treated like S2 (no ARE rule)"}
+    - {name: forest_reserve, group: 3, layer: waldreservate}
+    - {name: forest_distance_30m, group: 3, layer: tlm_bodenbedeckung, where: "OBJEKTART IN (6, 12, 13, 14)", buffer_m: 30}
+    - {name: lake_shore_20m, group: 3, layer: tlm_bodenbedeckung, where: "OBJEKTART = 10", buffer_m: 20, note: "lake Gewaesserraum (ARE 3.1.4)"}
+    - {name: unesco_natural, group: 3, layer: unesco_natural}
+    - {name: unesco_cultural_core, group: 3, layer: unesco_cultural, where: "type_de = 'Welterbestätte'"}
+    - {name: bln, group: 3, layer: bln_landschaften}
+    - {name: isos_500m, group: 3, layer: isos_settlements, buffer_m: 500}
+    - {name: crop_rotation_area, group: 3, layer: fruchtfolgeflaechen}
+    # 4 - technically unsuitable
+    - {name: slope_gt_40, group: 4, raster: T1_slope_deg.tif, op: ">", value: 40}
+    - {name: winter_yield_kwp_lt_300, group: 4, raster: T1_pv_winter_kwhkwp.tif, op: "<", value: 300}
+    - {name: winter_yield_ha_lt_0.12, group: 4, raster: T1_yield_winter_gwh_ha.tif, op: "<", value: 0.12}
+    - {name: unsuitable_ground, group: 4, layer: tlm_bodenbedeckung, where: "OBJEKTART IN (3, 7, 9, 15)", note: "boulders, scree, glacier, snowfield / dead ice"}
+    - {name: no_access, group: 4, raster: T1_access_remote.tif, op: "==", value: 1}
+
+# Stage 3: categorical inputs, built with the same rule syntax as the exclusion rules
+# C4 federal protection interest (ARE Table 7); a cell gets the highest class that hits it.
+# Not available: Pro Natura reserves, biosphere reserves, groundwater S3 / Sm in force.
+protection:
+  high:
+    - {name: hunting_ban_area, layer: jagdbanngebiet}
+    - {name: wildlife_quiet_zone, layer: wildruhezonen}
+    - {name: alpine_floodplain_regional, layer: alpine_au_ausserhalb_bundesinventar, note: "biotope outside the federal inventory"}
+    - {name: emerald_site, layer: smaragd_emerald_network}
+    - {name: groundwater_sh, layer: grundwasserschutzzone_s1_s2_sh_areale, where: "typ = 'Sh'"}
+    - {name: isos_800m_high_setting, layer: isos_settlements, where: "LageQuali IN ('XX/', 'XXX')", buffer_m: 800, note: "ring 500-800 m; inner 500 m is excluded"}
+    - {name: unesco_cultural_buffer, layer: unesco_cultural, where: "type_de = 'Pufferzone'"}
+    - {name: agricultural_area, layer: landwirtschaftliche_nutzungsflaechen, where: "lw_klasse IN ('Grasland', 'Uebrige LN')", note: "LN incl. BFF on LN (same polygons)"}
+  medium:
+    - {name: regional_nature_park, layer: regionale_naturpaerke}
+    - {name: groundwater_s3_planned, layer: grundwasserschutzzone_s1_s2_sh_areale, where: "typ = 'ZukuenftigeZoneS3'"}
+  low:
+    - {name: summer_grazing, layer: landwirtschaftliche_nutzungsflaechen, where: "lw_klasse = 'Soemmerungsgebiet'", note: "incl. BFF in summer grazing"}
+
+# C8 unfavourable ground (ARE Table 3, 'Nutzungsinteresse gering')
+ground_unfavourable:
+  - {name: permafrost, layer: permafrost, where: "indicator IN (-3, -2, -1, 0, 1, 5)", note: "incl. 1 = possible patchy permafrost"}
+  - {name: wetland_loose_rock, layer: tlm_bodenbedeckung, where: "OBJEKTART IN (2, 4, 8, 11)", note: "rock / boulders / scree partly vegetated, wetland"}
+
+# Stage 3: normalisation to 0-1 inside the candidate area (Task 2).
+# linear:     score = (value - x0) / (x1 - x0), clipped to 0-1  (x0 -> 0, x1 -> 1; x0 > x1 = lower is better)
+# percentile: the same, with x0 / x1 = percentiles p0 / p1 of the values in the candidate area
+# classes:    score per class value
+# nodata_score: score for candidate cells without a value
+criteria:
+  C1_yield:        {raster: T1_yield_winter_gwh_ha.tif, method: linear, x0: 0.12, x1: 1.0, label: "winter yield (GWh/ha)"}
+  C2_grid:         {raster: T1_dist_substation_m.tif, method: linear, x0: 10000, x1: 0, label: "distance to substation (m)"}
+  C3_access:       {raster: T1_dist_access_main_m.tif, method: linear, x0: 3000, x1: 0, label: "distance to main access road (m)"}
+  C4_protection:   {raster: T3_protection_class.tif, method: classes, scores: {0: 1.0, 1: 0.67, 2: 0.33, 3: 0.0}, label: "federal protection interest (0 none, 1 low, 2 medium, 3 high)"}
+  C5_biodiversity: {raster: T1_biodiversity_index_sdm.tif, method: percentile, p0: 99, p1: 1, label: "biodiversity index (SDM)"}
+  C6_wildness:     {raster: T1_wildnis_map.tif, method: linear, x0: 20, x1: 4, label: "wilderness (4 urban - 20 wild)"}
+  C7_acceptance:   {raster: T1_acceptance_map.tif, method: percentile, p0: 1, p1: 99, nodata_score: 0.0, label: "social acceptance"}
+  C8_ground:       {raster: T3_ground_unfavourable.tif, method: classes, scores: {0: 1.0, 1: 0.0}, label: "unfavourable ground (1 = yes)"}
+
+# Stage 3: weighting scenarios (Salak et al. 2024: NRG / ESS / SOC). Only the weights change.
+# Blocks: energy E = C1 C2 C3 C8 (inside: 0.50 / 0.24 / 0.16 / 0.10, order after Al Garni & Awasthi 2017),
+# nature N = C4 C5 C6 (equal), society S = C7.
+scenarios:
+  A: {name: "energy first (NRG)", blocks: "E 0.70 / N 0.15 / S 0.15",
+      weights: {C1_yield: 0.35, C2_grid: 0.17, C3_access: 0.11, C8_ground: 0.07, C4_protection: 0.05, C5_biodiversity: 0.05, C6_wildness: 0.05, C7_acceptance: 0.15}}
+  B: {name: "nature and landscape first (ESS)", blocks: "E 0.35 / N 0.50 / S 0.15",
+      weights: {C1_yield: 0.17, C2_grid: 0.09, C3_access: 0.06, C8_ground: 0.03, C4_protection: 0.17, C5_biodiversity: 0.17, C6_wildness: 0.16, C7_acceptance: 0.15}}
+  C: {name: "social acceptance first (SOC)", blocks: "E 0.35 / N 0.15 / S 0.50",
+      weights: {C1_yield: 0.17, C2_grid: 0.09, C3_access: 0.06, C8_ground: 0.03, C4_protection: 0.05, C5_biodiversity: 0.05, C6_wildness: 0.05, C7_acceptance: 0.50}}
+
+# Stages 5-6: portfolio maps and deck. Windows chosen from the data:
+# zoom = 15 km square with the largest ARE area that we exclude; aoi = 12 x 7 km window with the most
+# top 50 site area of all three scenarios together (min over A, B, C).
+portfolio:
+  zoom_centre: [2593650, 1152200]
+  zoom_size_m: 15000
+  zoom_name: "Saanenland – Obersimmental"
+  aoi_centre: [2587100, 1150400]
+  aoi_size_m: [12000, 7000]
+  aoi_name: "Saanenland"
+  deck_template: Portfolio_Exercise_3.pptx
+  deck_out: Portfolio_Exercise_3_filled.pptx
+  # judgement, not a result: the reason for the recommended scenario as written on portfolio page 16
+  recommendation_reason: >-
+    the least conflict with federal protection interests and biodiversity, and twice the winter production of
+    scenario C. A doubles production but ignores protection and acceptance; C reaches national interest at only
+    10 sites, mostly on farmland

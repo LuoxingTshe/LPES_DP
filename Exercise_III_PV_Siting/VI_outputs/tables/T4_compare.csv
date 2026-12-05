@@ -1,0 +1,5 @@
+pair,area_a_ha,area_b_ha,shared_ha,jaccard,sites_a_overlapping_b,sites_b_overlapping_a
+A-B,1011.5,654.0,154.75,0.102,10.0,10.0
+A-C,1011.5,596.5,0.0,0.0,0.0,0.0
+B-C,654.0,596.5,38.25,0.032,5.0,5.0
+all,,,0.0,,,

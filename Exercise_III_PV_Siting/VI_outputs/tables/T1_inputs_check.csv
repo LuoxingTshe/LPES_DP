@@ -1,0 +1,14 @@
+raster,coverage_pct,min,p50,max
+slope_deg,100.0,0.0,14.421,81.352
+pv_winter_kwhkwp,100.0,15.0,408.0,853.0
+gcr,100.0,0.0,0.252,0.75
+yield_winter_gwh_ha,100.0,0.0,0.242,5.165
+dist_access_main_m,100.0,0.0,250.0,10917.875
+dist_access_alt_m,100.0,0.0,50.0,10664.192
+dist_substation_m,100.0,0.0,4011.546,17843.836
+dem,100.0,401.812,979.188,4231.062
+biodiversity_index_sdm,97.68,0.264,0.466,0.72
+wildnis_map,97.73,4.0,8.0,20.0
+openspaces_map,67.92,0.014,0.363,0.99
+acceptance_map,94.72,0.065,0.432,0.821
+are_pruefenswerte_gebiete,7.67,1.0,1.0,1.0
